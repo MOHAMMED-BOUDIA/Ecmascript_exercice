@@ -8,6 +8,7 @@ function showProducts() {
     productItem.classList.add('product');
 
     productItem.innerHTML = `
+      <img src="${product.image}" alt="${product.name}" class="product-image">
       <h3>${product.name}</h3>
       <p>Price: ${product.price} DH</p>
     `;
